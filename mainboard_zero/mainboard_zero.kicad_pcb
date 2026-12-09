@@ -8296,7 +8296,7 @@
 		(property ki_fp_filters "PinHeader*2x20*P2.54mm*Vertical* PinSocket*2x20*P2.54mm*Vertical*")
 		(path "/d9f53fb6-33c3-4820-af80-4dac469cc778")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13367,7 +13367,7 @@
 		)
 		(path "/675aff65-4a3c-4d20-a7fc-a6b3c1333b6b")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -14377,7 +14377,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/3f643e54-942b-4e2a-a279-37d9d1c0efef")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -14666,7 +14666,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/884e60ba-a5c0-4a0a-9b1f-abeedf6070d1")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -15369,7 +15369,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/d35721fa-671d-4f2d-98c6-cf4eb5980771")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -15899,7 +15899,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/d6116998-e426-4a2b-80be-def3e82fdf12")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16521,7 +16521,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/8b28b71f-933f-4f90-982f-3ea5bb523659")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -27776,7 +27776,7 @@
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*")
 		(path "/17812ab6-9c77-45c4-a05c-539fe1ceca3f")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -29636,7 +29636,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d4cfa792-69f9-451e-89c3-b433b16e6cb3")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -31874,7 +31874,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/4c5a021e-493a-4b55-aca0-c813d672fd0f")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -33480,7 +33480,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/79f292ec-b9d0-4ba5-8df7-53fee4ef41ec")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -33914,7 +33914,7 @@
 		(property ki_fp_filters "Connector*:*_1x??-1MP*")
 		(path "/5c727e89-f8a6-4ecf-81e6-772834a745f8")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -35285,7 +35285,7 @@
 		)
 		(path "/1696112f-a9ac-44f8-a381-1e2a6e0d65de")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -35856,7 +35856,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/417be374-60f0-4e9f-ace1-76d562154a18")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -36039,7 +36039,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/f8562db9-8d05-46c5-af4e-957b3c602ba4")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -36222,7 +36222,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/80a084bd-232d-4e53-ab9c-18f81b2bc785")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -36669,7 +36669,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/60fdbc4d-7851-43b9-a71a-9a8cbb3e304a")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -36852,7 +36852,7 @@
 		(property ki_fp_filters "Jumper* TestPoint*2Pads* TestPoint*Bridge*")
 		(path "/e9e34e9a-a902-4333-835b-9f130611f58a")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -37111,7 +37111,7 @@
 		(property ki_fp_filters "Jumper* TestPoint*2Pads* TestPoint*Bridge*")
 		(path "/d49b5d87-01dc-48a1-8409-cfc95829947f")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -39965,7 +39965,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/49347953-4596-46f8-9828-7de53064a4ec")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -40671,7 +40671,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/5ad85f73-9583-45de-8110-88f5ae9b026b")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -42639,7 +42639,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/4d211df9-8e6c-4074-8d40-37814f4d5f00")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -43664,7 +43664,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/f8bd2d8a-b29f-4f85-85f6-73400b5005bd")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -44086,7 +44086,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/532fcb42-4e9e-45ba-8308-c65187246b5a")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -44875,7 +44875,7 @@
 		(property ki_fp_filters "Connector*:*_1x??-1MP*")
 		(path "/1adfa60f-e235-48c1-a6c5-0fb7cff23780")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -45347,7 +45347,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/affb3b11-7724-41b1-abbe-c4022146a17f")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -46313,7 +46313,7 @@
 		)
 		(path "/eafd7245-cb53-4247-83a6-8799f284456e")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -53717,7 +53717,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/113cbc07-547a-423b-87bb-8b98c45918e2")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -54110,7 +54110,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/487281a8-f64e-4e82-ad5a-4ac460847442")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -54337,7 +54337,7 @@
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*")
 		(path "/8d64ae4e-0b31-4198-9854-e302f11434f1")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -55727,7 +55727,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/8c7e80f6-4b31-463d-a44c-d6a2705b02b2")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -56516,7 +56516,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/e1bbbee2-8a71-4f6c-a45d-d9168e9a5d27")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -58012,7 +58012,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/64dd924b-9e0e-4347-aadf-3e2201ea0fcf")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -58774,7 +58774,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/a8025c8b-1e48-45d0-b930-e7cfaf3f382d")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -60337,7 +60337,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c81d7edf-ff54-4fae-b49b-d5f3d748771a")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -60731,7 +60731,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/edcb4ccf-7827-4a94-95ac-41b617910d67")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -62394,7 +62394,7 @@
 		(property ki_fp_filters "Jumper* TestPoint*2Pads* TestPoint*Bridge*")
 		(path "/9e21a888-71e0-477d-be91-661a252dece6")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -66090,7 +66090,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e369f274-ee6e-4c03-8fd8-9e4fd69680d5")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -67046,7 +67046,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/f8db80cb-2b62-4bf1-8119-d505b27cdc83")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -67832,7 +67832,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/6ce00aec-e2d3-4548-8476-83df163c8a54")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -71397,7 +71397,7 @@
 		(property ki_fp_filters "Jumper* TestPoint*2Pads* TestPoint*Bridge*")
 		(path "/8c770a82-349e-4f17-9f6f-7f770a58892a")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -71651,7 +71651,7 @@
 		(property ki_fp_filters "Connector*:*_1x??-1MP*")
 		(path "/b8bd2934-1ad7-439a-ae55-d74ff69951f9")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -73266,7 +73266,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e4e57f79-4e0b-4799-b645-0c1639a41a17")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -73447,7 +73447,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/dfae0f11-84e9-48bb-a95f-8191d81ea43f")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -76353,7 +76353,7 @@
 		)
 		(path "/ca8ba987-e902-463c-b6bd-71374fe06b1a")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -76905,7 +76905,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/963aed8f-11bf-47a4-86f2-7055fe3577d9")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -77087,7 +77087,7 @@
 		)
 		(path "/d4d58150-e4e4-437d-9945-67f5be52ad32")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -77757,7 +77757,7 @@
 		(property ki_fp_filters "ESP32-C6-WROOM-1*")
 		(path "/cfb5584b-a60b-4b40-acbc-557c4c43e0fc")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -78482,7 +78482,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e7e7b986-0f22-401a-bd9e-82f5339af750")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -79791,7 +79791,7 @@
 		(property ki_fp_filters "ESP32-C6-WROOM-1*")
 		(path "/3c7202ea-753d-4da5-b5e5-4ff50b4a123d")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -80537,7 +80537,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/653f3624-6d0c-4552-bb87-95fc86dc761c")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -82805,7 +82805,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/a8cf62ce-d4e5-47ea-ba5b-cec431084996")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -84249,7 +84249,7 @@
 		(property ki_fp_filters "Jumper* TestPoint*2Pads* TestPoint*Bridge*")
 		(path "/21aa67d5-85ae-46cb-9827-698389a8a57c")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -84881,7 +84881,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/0a5dbbf6-a28f-4116-a3c3-41c069e135a6")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -86412,7 +86412,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/2a6ee4af-2987-4eee-8c7b-b48f1d7fcdcc")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -87984,7 +87984,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d0c8d0c1-82b6-4069-baba-b18b18ccfa0a")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -90766,7 +90766,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/dc7c34ad-975d-4d00-83e9-213cefbc72bf")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -91584,7 +91584,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/5c0b0ea8-0bfe-49a2-8eab-d90fd5f4afa1")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -92789,7 +92789,7 @@
 		(property ki_fp_filters "Connector*:*_1x??-1MP*")
 		(path "/0f916c67-2470-4bef-8bc1-d712ddb2e7d8")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -93988,7 +93988,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/0fed2a2d-b71d-45b3-921a-1d982f6c2d86")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -95009,7 +95009,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/250c215c-cc2c-4a33-b238-afb9e8015f89")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -97877,7 +97877,7 @@
 		(property ki_fp_filters "Connector*:*_1x??-1MP*")
 		(path "/bcdf4ee0-38f2-4049-821f-8b5d8490a944")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -98389,7 +98389,7 @@
 		(property ki_fp_filters "Connector*:*_1x??-1MP*")
 		(path "/cb632a4e-2395-4d91-a53b-3534fcbec951")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -102977,7 +102977,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/6f1af38d-584b-4250-9f1b-71e34598dd8f")
 		(sheetname "/")
-		(sheetfile "top_board_zero.kicad_sch")
+		(sheetfile "mainboard_zero.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -109214,7 +109214,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "Expansion connector"
+	(gr_text "Addon connector"
 		(at 134.22 49.31 0)
 		(layer "F.SilkS")
 		(uuid "3a91ce3e-ceda-4ff4-a1d8-326afd0fec16")
@@ -109250,7 +109250,7 @@
 			(justify bottom)
 		)
 	)
-	(gr_text "Project Snowdive\nTOP-PIZERO V1"
+	(gr_text "Project Snowdive\nMOBO-PIZERO V1"
 		(at 133.86 112.68 0)
 		(layer "F.SilkS")
 		(uuid "66bb351e-f419-4907-8059-b9da9773a66c")
@@ -109574,7 +109574,7 @@
 			(justify bottom mirror)
 		)
 	)
-	(gr_text "connectors\nFFC"
+	(gr_text "expansion\nFFC"
 		(at 131.75 106.92 0)
 		(layer "B.SilkS")
 		(uuid "366a61a6-c9c5-46b7-ada9-56bd26443102")
@@ -109731,7 +109731,7 @@
 			(justify left bottom mirror)
 		)
 	)
-	(gr_text "TOP-\nZERO\nV1"
+	(gr_text "MOBO\nZERO\nV1"
 		(at 126.38 70.24 0)
 		(layer "B.SilkS")
 		(uuid "cd44a640-784b-4729-ba90-3d89a008343c")

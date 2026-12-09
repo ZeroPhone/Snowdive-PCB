@@ -554,7 +554,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "top_board_zero.kicad_pro",
+    "filename": "mainboard_zero.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -829,8 +829,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "top_board_zero.kicad_sch",
-        "name": "top_board_zero",
+        "filename": "mainboard_zero.kicad_sch",
+        "name": "mainboard_zero",
         "uuid": "e52ba1d2-b349-4f22-b615-941f863c8a47"
       }
     ],
@@ -840,7 +840,7 @@
   "sheets": [
     [
       "e52ba1d2-b349-4f22-b615-941f863c8a47",
-      "top_board_zero"
+      "mainboard_zero"
     ],
     [
       "95d99fc7-a57a-46cc-8a05-15fe44a11a28",
