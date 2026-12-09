@@ -1,4 +1,4 @@
-# TOP-PIZERO Snowdive board v0
+# MOBO-ZERO Snowdive board v1
 
 This board is confirmed to function standalone. It also is designed (but currently untested) to function connected to a bottom board, for instance, the BTM-PALMTOP.
 
@@ -8,34 +8,23 @@ This board works from a 5V/1.5A or 5V/3A input. If you want to get USB host mode
 
 You can still use the Pi Zero HDMI port for setup if required for OS setup.
 
-You might benefit from a USB-UART adapter for debugging the system, though it's not required. A USB-UART adapter can be connected into the expansion header. Remember to check config.txt and cmdline.txt to make sure that UART console is enabled.
+You might benefit from a USB-UART adapter for debugging the system, though it's not required. A USB-UART adapter can be connected into the Picoprobe JST-SH 3pin socket or the addon header. Remember to check config.txt and cmdline.txt to make sure that UART console is enabled.
 
 ## Assembly
-
-### FIXES REQUIRED FOR V0
-
-- Remove resistor R6 (next to I2C GPIO expander U27 in the section `I2C GPIO a`),
-- Add a ~51K resistor soldered to the VSYS side of C51 in `modem buck` section (can reuse the removed R6 for this)m
-- Magnet wire the added resistor's other pin to pin 6 (EN) of U17 MIC2876, signal `EN_5V_BOOST`, section `5V boost`,
-- Remove neopixels LED1 and LED2 at the top of the board (unless you've ensured that they're assembled correctly by JLCPCB, which has a likelihood of 50%).
-- Desolder the TVS diode D5 in the `LTE modem` section if it's found out to be shorting the modem VBAT `+3V5` rail (possible if it was assembled incorrectly by JLCPCB, which has a likelihood of 50%).
 
 ### After-PCBA steps
 
 - If assembled without a modem, solder on a modem as desired (not required)
 - If assembled single-sided, solder on a SIM slot and an expansion header as desired (not required)
-- Solder the Pi Zero on flush onto the board. Use a headers-less Pi Zero.
-- Solder the Pi Zero USB testpoints to the solder points under the board using thin wires (i.e. magnet wire or stranded wire). Check for shorts to GND (in particular the microUSB shield pads) after soldering.
-
-### After-assembly preparations
-
-None.
+- If using a flat underside Zero-compatible board, solder it flush onto the board.
+- If using a populated underside Zero-compatible board, solder it onto the board using pin headers inbetween.
+- Solder the Pi Zero USB testpoints or pads to the corresponding solder points under the board using thin wires (i.e. magnet wire or stranded wire). Check for shorts to GND (in particular the microUSB shield pads) after soldering. Mind the USB data polarity.
 
 ## Bringup
 
 ### Testing under Linux
 
-Make sure to run raspi-config to enable I2C, and that `i2c-dev` is added into `/etc/modules`.
+Make sure to run raspi-config to enable I2C (or load corresponding I2C overlays for your board), and that `i2c-dev` is added into `/etc/modules`.
 
 ### USB subsystem
 
@@ -54,8 +43,6 @@ The `i2c-tools` package is a prerequisite for this - you can get it by using `su
 The USB-C socket will then get connected through a USB hub, instead of being connected directly.
 
 Note: This command can also be executed when using a network connection over USB (i.e. USB-Ethernet), but do expect that you might need to open a new SSH session, as the old session might freeze.
-
-*Next revision will join these pins into a single GPIO, so the command for V1 will change.*
 
 ### Modem
 
@@ -76,7 +63,7 @@ The `i2c-tools` package is a prerequisite for this - you can get it by using `su
 ## Info
 
 - Software: Kicad 9
-- Version: 0
+- Version: 1
 - PCB size: 111x80
-- Layer count: 2
+- Layer count: 2/4
 - Recommended thickness: 1.6mm
