@@ -210,7 +210,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/8681483a-60d0-4f20-85c2-7cd322104e4d")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -995,7 +995,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/19059283-7ff1-42d0-8234-cd1711e64b01")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9529,7 +9529,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/927b5f9c-7d8f-43d5-a3ac-e0b514d97aa2")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9669,7 +9669,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/4ccd7a02-0aa1-4a3b-8b9e-8d65ffaaf341")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10044,7 +10044,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/d35721fa-671d-4f2d-98c6-cf4eb5980771")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10643,7 +10643,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/c6132423-1c85-4b79-ac1e-1b19be9574a5")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -11321,7 +11321,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/0fc99bba-9c21-4865-8e62-896447a4744c")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16030,7 +16030,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/b3fbdc3f-74c5-4d27-8cbd-df2811e00371")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -17512,7 +17512,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/93e4344e-4037-4e76-ba3e-e82b0f874b52")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -17707,7 +17707,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/4de5cfe5-4c39-4dbf-a2d7-3e2021a819b4")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -17902,7 +17902,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/6400b507-975e-4fdd-9cb4-16e010269fa5")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -18693,7 +18693,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/83ca435f-8873-491c-9e5b-d5f5b0e3b446")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -18888,7 +18888,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/3e43037c-e0e8-4beb-bf3a-3f9ec1ea7d6e")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -19271,7 +19271,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/e990b01a-3b5d-44a9-8023-8be550d15cc0")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -19466,7 +19466,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/cd8028f8-6e1f-412d-bc84-7b008315e8d6")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -20143,7 +20143,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/686ff3c9-0dd0-47b1-a5c3-d581d57eb09b")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -20323,7 +20323,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/8b28b71f-933f-4f90-982f-3ea5bb523659")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -20463,7 +20463,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/3ca9147e-0473-41e0-9338-c2ee71ade5bb")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -21012,7 +21012,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/9d35eb1d-9de3-4015-8c9a-df8bcf83315c")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -21536,7 +21536,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/989d78c2-481b-46b4-9b32-747a702b58c7")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -21676,7 +21676,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/6848f857-e9b7-43b3-ac5f-eba3c64e3f41")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -22271,7 +22271,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/c5bf343d-0c9e-4e7e-ac32-5eacad526e96")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -22820,7 +22820,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/f20bc1f3-66ec-4842-8e49-3eeb047741b5")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -23015,7 +23015,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/4dc5d011-a84d-4a2e-abdd-e98bd96e58e4")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -23200,7 +23200,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/2bcdd32a-af8e-431f-a9f2-09c6dd6eba6a")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -23395,7 +23395,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/dde2c8c8-ae40-45b8-a5a4-5b02eacdd037")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -23580,7 +23580,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/e922d48e-c894-4d2d-aea0-f63af205dc15")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -23775,7 +23775,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/e6f16cc4-725f-4d2e-8a3e-11f530f6e3c7")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -23970,7 +23970,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/b3459ca6-74e5-4096-bf85-79d1a44809ae")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -25723,7 +25723,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/967e992f-0795-4720-9643-b5eeaa0400b3")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -32331,7 +32331,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/748e27f1-4057-40ba-8d49-78929af893ad")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -32516,7 +32516,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/600b68e0-c72b-4d81-9eab-059722035331")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -32711,7 +32711,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/63e5dcd0-6ced-4c32-9d4f-f2ef149e1c42")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -32906,7 +32906,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/429a0d59-ab69-4615-ac9f-5ecb02dde1d8")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -41640,7 +41640,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/66fde83e-f4e9-4a3b-966c-5b267541460b")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -41838,7 +41838,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/86225bf5-45ce-482d-955f-e5ec6b6e14ef")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -43633,7 +43633,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/040821aa-a04e-43b4-b7aa-66f0c79af4f6")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -45747,7 +45747,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/fd5bce25-d33f-4bf0-a407-3d48916e42dc")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -45946,7 +45946,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/55cf5b06-4ccf-4b7c-a954-0049107f7e03")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -46342,7 +46342,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d29f5deb-6314-4358-9f04-fe91322dc218")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -50812,7 +50812,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/fcf4f666-3e55-4c9e-b39a-ff0cc9ccc8d8")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -52033,7 +52033,7 @@
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*")
 		(path "/1d4d337b-1608-44fd-b472-376e3d57ea87")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -53093,7 +53093,7 @@
 		)
 		(path "/a68a09fb-f156-4377-bb70-0a2ed3c93bd4")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -54000,7 +54000,7 @@
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*")
 		(path "/dba0411f-cc83-4c96-9e63-a107e8a3a9b8")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -54358,7 +54358,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/cda401d6-b3ac-4a32-a0d5-865d4800a33c")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -55513,7 +55513,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/da23f097-7680-4cf9-9eec-542fe239508c")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -57813,7 +57813,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/b5129967-9b3b-4b01-aa14-53f8606ff802")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -64412,7 +64412,7 @@
 		(property ki_fp_filters "Crystal*")
 		(path "/0428eb40-53dd-45e1-84ec-01eb879bc182")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -65378,7 +65378,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/df60cb45-fc42-4ab4-aee0-d7577a48ea12")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -66102,7 +66102,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/a8cf62ce-d4e5-47ea-ba5b-cec431084996")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -69751,7 +69751,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/4f66ba30-c069-4518-a5ba-6f138435e658")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -70333,7 +70333,7 @@
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*")
 		(path "/86bc7336-b402-46d2-8945-8a3d5a7942e0")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -70860,7 +70860,7 @@
 		)
 		(path "/0c7bedc2-9a89-4bb8-a887-f35aa317baa6")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -73181,7 +73181,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/37df7b25-bb75-484b-b5f5-783201b92ba1")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -73921,7 +73921,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/5eb65ef5-405b-45b4-9520-b69ea5b66d33")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -76187,7 +76187,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/fbe90d36-3d64-4434-a085-894db32989a3")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -82469,7 +82469,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/d6c8327a-ef2e-4966-b7a7-b99553b88ac4")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -85342,7 +85342,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/044ced15-59a8-435e-a5e9-acc8724cf631")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -88894,7 +88894,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/e1bbbee2-8a71-4f6c-a45d-d9168e9a5d27")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -90943,7 +90943,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c7ffadf7-54fd-4a69-92e8-ddf713874810")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -91799,7 +91799,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/bf4502d5-93ea-4e50-a9a9-0e4679ceb5df")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -94940,7 +94940,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/5f456665-2ca5-4d65-96c9-0d5b23bf52a8")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -96012,7 +96012,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/10b2e0d7-5144-4ce8-855b-7507ee358560")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -96861,7 +96861,7 @@
 		(property ki_fp_filters "Connector*:*_1x??-1MP*")
 		(path "/0f916c67-2470-4bef-8bc1-d712ddb2e7d8")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -97915,7 +97915,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e4f1ea5f-9f89-46fa-be46-02e77123f25c")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -98113,7 +98113,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/9b8dfd67-ca90-4e08-b46d-1000c831acff")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -99625,7 +99625,7 @@
 		(property ki_fp_filters "SOIC*5.23x5.23mm*P1.27mm*")
 		(path "/89f649a8-8ef8-4b8b-9bac-a0a43f467d10")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -101803,7 +101803,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/2b3bbbcc-bae1-4372-a133-93c8498f60bf")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -103045,7 +103045,7 @@
 		(property ki_fp_filters "Jumper* TestPoint*2Pads* TestPoint*Bridge*")
 		(path "/1ca3bb02-77bc-4c52-9967-4d8d72fec60e")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -106691,7 +106691,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/81043429-fa85-4881-b9d4-53aac645db67")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -107972,7 +107972,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/cc059bd5-deac-466f-bb5a-91ab12150bce")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -108975,7 +108975,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/8747a0fb-4948-4717-b6f7-49d4c11e2087")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -109301,7 +109301,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c161d85f-8a6b-4c03-b1c4-e76d998ed4c5")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -109697,7 +109697,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/6018ddce-80f7-4eff-8a18-0d84048f181d")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -115084,7 +115084,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/3dacf0a7-63e4-4bd6-b75c-662ddccad24c")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -115282,7 +115282,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d8733b99-555f-4813-87a2-35966837e377")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -117037,7 +117037,7 @@
 		)
 		(path "/2212062c-f470-4845-a7c2-af09307c55eb")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -119760,7 +119760,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/624424b3-6f50-4cc3-8b80-bf1cec3a4f25")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -122256,7 +122256,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/45c2a6c4-af19-4fa6-acad-57867e5df63d")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -124967,7 +124967,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/114f205b-6931-4a81-8f8d-4dab3655e061")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -125758,7 +125758,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/3e62d006-3f82-4736-95c9-9cb9aa4c4cca")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -126412,7 +126412,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/f2d337f3-72b8-44bd-8398-889781f212b3")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -126808,7 +126808,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7aff353e-07ef-4092-b764-411067a7a969")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -128210,7 +128210,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/7f8d8c08-3c61-497f-b045-9ad11cdc30a2")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -136346,7 +136346,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7c1f46d8-15a3-422f-b884-1287b97ba2d0")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -136543,7 +136543,7 @@
 		)
 		(path "/d4d58150-e4e4-437d-9945-67f5be52ad32")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -138315,7 +138315,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/abf58ee9-01ea-4eb6-ab5a-f494bf961e42")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -141022,7 +141022,7 @@
 		(property ki_fp_filters "Connector*:*_1x??-1MP*")
 		(path "/bcdf4ee0-38f2-4049-821f-8b5d8490a944")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -142424,7 +142424,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/0fcad607-539d-4185-b0c1-fdcb942d7730")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -145827,7 +145827,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/3f37ec48-859b-4af5-9ae2-e84f009cf655")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -146553,7 +146553,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/090cc483-b991-4f6b-abd9-f06410b78ef0")
 		(sheetname "/")
-		(sheetfile "bottom_board_palmtop.kicad_sch")
+		(sheetfile "extension_palmtop.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -153583,8 +153583,8 @@
 			(justify bottom)
 		)
 	)
-	(gr_text "BTM-PALMTOP V1"
-		(at 110.03 68.95 0)
+	(gr_text "EXT-PALMTOP V1"
+		(at 110.486194 68.9 0)
 		(layer "F.SilkS")
 		(uuid "44a3f2ae-80a9-43e0-a9f0-025c74a2633f")
 		(effects
@@ -154137,7 +154137,7 @@
 			(justify bottom mirror)
 		)
 	)
-	(gr_text "Project Snowdive\nBTM-PALMTOP V1"
+	(gr_text "Project Snowdive\nEXT-PALMTOP V1"
 		(at 125.113064 132.891818 0)
 		(layer "B.SilkS")
 		(uuid "52304f97-c5fe-4ec4-90da-6b27fc33d074")
