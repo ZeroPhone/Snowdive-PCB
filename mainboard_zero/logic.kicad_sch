@@ -2764,7 +2764,7 @@
 		)
 		(uuid "bd7754fa-993c-491c-aec0-174a78c8c4c7")
 	)
-	(text "EC_PRESENT is an analog-ish signal\nand has to be buffered\ninto EC_PRESENT_BUF,\nso that it can be used as pull\nresistor source where necessary.\n\nEC_PRESENT is pulled weakly up (51K)\nwhen an extension board is absent,\nand pulled strongly down (2K)\nwhen an extension board is connected.\n\nVSYS is zener-downregulated\nto avoid VCC_IOMUX getting above 3.3V.\nHopefully it's enough current!"
+	(text "EC_PRESENT is an analog-ish signal\nand has to be buffered\ninto EC_PRESENT_BUF,\nso that it can be used as pull\nresistor source where necessary.\n\nEC_PRESENT is pulled weakly up (51K)\nwhen an expansion board is absent,\nand pulled strongly down (2K)\nwhen an expansion board is connected.\n\nVSYS is zener-downregulated\nto avoid VCC_IOMUX getting above 3.3V.\nHopefully it's enough current!"
 		(exclude_from_sim no)
 		(at 38.1 92.964 0)
 		(effects

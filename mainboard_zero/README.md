@@ -1,6 +1,6 @@
 # MOBO-ZERO Snowdive board v1
 
-This board is confirmed to function standalone. It also is designed (but currently untested) to function connected to a bottom board, for instance, the BTM-PALMTOP.
+This board is designed to function standalone. It also is designed and tested to function connected to an expansion board, for instance, the EXP-PALMTOP.
 
 ## Requirements
 
@@ -15,7 +15,7 @@ You might benefit from a USB-UART adapter for debugging the system, though it's 
 ### After-PCBA steps
 
 - If assembled without a modem, solder on a modem as desired (not required)
-- If assembled single-sided, solder on a SIM slot and an expansion header as desired (not required)
+- If assembled single-sided, solder on a SIM slot and an addon header as desired (not required)
 - If using a flat underside Zero-compatible board, solder it flush onto the board.
 - If using a populated underside Zero-compatible board, solder it onto the board using pin headers inbetween.
 - Solder the Pi Zero USB testpoints or pads to the corresponding solder points under the board using thin wires (i.e. magnet wire or stranded wire). Check for shorts to GND (in particular the microUSB shield pads) after soldering. Mind the USB data polarity.
