@@ -8968,6 +8968,16 @@
 		)
 		(uuid "b22630d5-4f59-4b51-93bf-00956125894f")
 	)
+	(text "redundant"
+		(exclude_from_sim no)
+		(at 123.19 166.878 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+		(uuid "b3b227b0-4b20-4d0d-b37d-07953300552c")
+	)
 	(text "After bootup (EC disconnected)"
 		(exclude_from_sim no)
 		(at 263.017 301.752 0)
@@ -25628,10 +25638,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "8694918e-32d8-4680-a931-c123e75a078e")
 		(property "Reference" "R100"
 			(at 125.222 170.688 90)
