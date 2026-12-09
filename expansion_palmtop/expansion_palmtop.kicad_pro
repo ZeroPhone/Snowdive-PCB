@@ -633,7 +633,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "extension_palmtop.kicad_pro",
+    "filename": "expansion_palmtop.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -896,8 +896,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "extension_palmtop.kicad_sch",
-        "name": "extension_palmtop",
+        "filename": "expansion_palmtop.kicad_sch",
+        "name": "expansion_palmtop",
         "uuid": "8978b49f-2e56-47e1-8d7c-c31ed8b7a8ae"
       }
     ],
@@ -907,7 +907,7 @@
   "sheets": [
     [
       "8978b49f-2e56-47e1-8d7c-c31ed8b7a8ae",
-      "extension_palmtop"
+      "expansion_palmtop"
     ],
     [
       "302b4957-4a57-4c5f-969c-c84eae9303f5",
