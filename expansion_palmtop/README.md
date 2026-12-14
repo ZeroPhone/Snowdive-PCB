@@ -1,6 +1,6 @@
 ## Ordering
 
-You can order a batch of these boards installed at JLCPCB.
+You can order a batch of these boards assembled at JLCPCB.
 
 - [ ] Make sure you download a version that's explicitly tagged as "ordered" in the commit message. Do not order boards that are marked WIP on the silkscreen. If clarity is needed, do reach out.
 - [ ] Install [the JLCPCB export plugin](https://github.com/Bouni/kicad-jlcpcb-tools/issues)
