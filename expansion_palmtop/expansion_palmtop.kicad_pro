@@ -673,7 +673,7 @@
       "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "expansion_palmtop.step",
       "svg": "",
       "vrml": ""
     },

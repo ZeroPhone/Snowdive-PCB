@@ -594,7 +594,7 @@
       "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "top_board_pizero.step",
+      "step": "mainboard_zero.step",
       "svg": "",
       "vrml": ""
     },
